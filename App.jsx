@@ -131,7 +131,7 @@ export default function App() {
     initAuth();
     const unsubscribe = onAuthStateChanged(auth, (u) => {
       setUser(u);
-      if (!u) setLoading(false);
+      setLoading(false);
     });
     return () => unsubscribe();
   }, []);
